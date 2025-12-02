@@ -1,0 +1,21 @@
+[2025-12-02 18:21:42,403] [INFO] [settings] Logging setup complete.
+[2025-12-02 18:21:42,413] [WARNING] [client] API credentials not found in environment variables.
+[2025-12-02 18:21:43,380] [INFO] [client] Initialized Futures Client (Testnet=True)
+[2025-12-02 18:21:49,486] [ERROR] [client] Unexpected error: API Secret required for private endpoints
+[2025-12-02 18:21:49,487] [ERROR] [client] Failed to get balance: API Secret required for private endpoints
+[2025-12-02 18:22:23,908] [ERROR] [client] API Error: APIError(code=-1121): Invalid symbol.
+[2025-12-02 18:22:23,909] [INFO] [client] Retrying in 1s...
+[2025-12-02 18:22:25,038] [ERROR] [client] API Error: APIError(code=-1121): Invalid symbol.
+[2025-12-02 18:22:25,039] [INFO] [client] Retrying in 2s...
+[2025-12-02 18:22:27,353] [ERROR] [client] API Error: APIError(code=-1121): Invalid symbol.
+[2025-12-02 18:22:27,353] [ERROR] [client] Failed to get price for BTC: APIError(code=-1121): Invalid symbol.
+[2025-12-02 18:26:07,450] [INFO] [orders] Placing STOP_LIMIT SELL order for 1.0 BTC at 1.0 (Stop: 1.0)
+[2025-12-02 18:26:07,451] [ERROR] [client] Unexpected error: API Secret required for private endpoints
+[2025-12-02 18:26:07,451] [ERROR] [orders] Failed to place stop-limit order: API Secret required for private endpoints
+[2025-12-02 18:33:38,803] [INFO] [settings] Logging setup complete.
+[2025-12-02 18:33:38,810] [WARNING] [client] API credentials not found in environment variables.
+[2025-12-02 18:33:39,915] [INFO] [client] Initialized Futures Client (Testnet=True)
+[2025-12-02 18:34:09,892] [ERROR] [client] Unexpected error: API Secret required for private endpoints
+[2025-12-02 18:34:09,893] [ERROR] [client] Failed to get balance: API Secret required for private endpoints
+[2025-12-02 18:34:27,199] [ERROR] [client] Unexpected error: API Secret required for private endpoints
+[2025-12-02 18:34:27,200] [ERROR] [orders] Failed to get open orders: API Secret required for private endpoints
